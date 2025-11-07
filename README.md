@@ -34,4 +34,9 @@ This project builds an automated framework to:
    - Input: PLM Embeddings
    - Output: CSV of Top n pairs of pairs per organism
    - Uses FAISS to quickly index and compare pairs with other pairs from other organisms to find the top n similar pairs per organism
-     which will be used to test novel PPI 
+     which will be used to test novel PPI
+---
+
+## 📊 Data
+
+Fitness Browser: https://fit.genomics.lbl.gov/cgi-bin/myFrontPage.cgi
