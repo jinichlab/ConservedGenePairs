@@ -1,0 +1,15 @@
+p_value_fdr/
+p_values/
+fitness_results/
+gls_coefficients/
+org_fasta_files/
+organism_fitness_data/
+plm_embeddings/
+sequence_augmented/
+redundant/
+significant_interactions/
+top_gls_pairs/
+*.csv
+feba.db
+.DS_Store
+.venv/
